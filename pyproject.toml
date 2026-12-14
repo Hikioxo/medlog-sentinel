@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65.5", "wheel>=0.40"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "medlog-sentinel"
+version = "0.1.0.dev0"
+description = "Local triage of structured service logs with redacted Markdown and JSON reports"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+medlog-sentinel = "medlog_sentinel.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Hikioxo/medlog-sentinel"
+
+[tool.setuptools]
+packages = ["medlog_sentinel"]
+package-dir = {medlog_sentinel = "src"}
+include-package-data = false
+license-files = ["LICENSE"]

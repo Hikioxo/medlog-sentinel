@@ -1,0 +1,3 @@
+2026-01-01 10:00:00 [INFO] [GATEWAY] Synthetic baseline [200ms]
+2026-01-01 10:00:01 [ERROR] [GATEWAY] TIMEOUT FAKE-PATIENT token=DEMO-SECRET [2000ms]
+2026-01-01 10:00:04 [ERROR] [GATEWAY] Synthetic rejected request [400ms]

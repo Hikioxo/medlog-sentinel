@@ -5,3 +5,14 @@ __pycache__/
 .venv/
 venv/
 *.log.report.md
+*.log.report.json
+/local_logs/
+/reports/
+*.log
+!sample_logs/simrs_server.log
+/build/
+/dist/
+*.egg-info/
+/P0_AUDIT.md
+/P*_CHECKPOINT.md
+/R*_CHECKPOINT.md

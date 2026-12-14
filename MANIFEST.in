@@ -1,0 +1,4 @@
+global-exclude *
+include LICENSE README.md pyproject.toml MANIFEST.in
+include src/__init__.py src/analyzer.py src/cli.py src/contracts.py
+include src/parser.py src/redaction.py src/reporter.py

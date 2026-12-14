@@ -1,0 +1,3 @@
+2026-01-01 08:00:00 [INFO] [LAB-LIS] Synthetic baseline [100ms]
+2026-01-01 08:00:03 [ERROR] [LAB-LIS] FAKE-PATIENT token=DEMO-SECRET [300ms]
+2026-01-01 08:00:07 [CRITICAL] [LAB-LIS] Synthetic result failure [900ms]

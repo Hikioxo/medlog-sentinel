@@ -1,0 +1,3 @@
+2026-01-01 09:00:10 [INFO] [EMR-API] FAKE-PATIENT token=DEMO-SECRET [1200ms]
+2026-01-01 09:00:00 [INFO] [EMR-API] Synthetic baseline [150ms]
+2026-01-01 09:00:05 [WARN] [EMR-API] Synthetic slow request [1000ms]
