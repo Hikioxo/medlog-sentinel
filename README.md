@@ -6,7 +6,7 @@ It summarizes structured logs in Markdown or JSON to support incident triage and
 
 ## Install
 
-Use an activated virtual environment. Python 3.11 is the minimum. The CI targets are 3.11 through 3.14. See [CONTRIBUTING.md](CONTRIBUTING.md) for validation instructions. This development version has no runtime dependencies.
+MedLog-Sentinel 0.1.0 requires Python 3.11 or later and has no external runtime dependencies. Use an activated virtual environment. CI targets Python 3.11 through 3.14 on Windows and Ubuntu. See [CONTRIBUTING.md](CONTRIBUTING.md) for validation instructions.
 
 From a checkout with setuptools 65.5+ and wheel 0.40+ already available, install offline with
 
@@ -14,10 +14,10 @@ From a checkout with setuptools 65.5+ and wheel 0.40+ already available, install
 python -m pip install --no-index --no-deps --no-build-isolation .
 ```
 
-Alternatively, install a locally built wheel from a trusted directory. This example uses the development filename.
+Alternatively, download the wheel and `SHA256SUMS.txt` from the [v0.1.0 release](https://github.com/Hikioxo/medlog-sentinel/releases/tag/v0.1.0). Verify the wheel's SHA-256 against the corresponding entry before installing.
 
 ```sh
-python -m pip install --no-index --no-deps ./medlog_sentinel-0.1.0.dev0-py3-none-any.whl
+python -m pip install --no-index --no-deps ./medlog_sentinel-0.1.0-py3-none-any.whl
 medlog-sentinel --help
 ```
 

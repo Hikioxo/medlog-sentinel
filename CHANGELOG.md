@@ -1,10 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.0
 
-- Added optional per-service thresholds and healthcare triage checks. Schema 1 gains additive `service_thresholds_ms` and `rca.triage` fields. Anomaly counts include the full valid input.
-- Added synthetic LIS, EMR and gateway scenarios. Additional approved service labels now appear literally in reports. Review the mapping and metadata before sharing.
-
+- Added optional per-service thresholds and healthcare triage checks. Anomaly counts include the full valid input.
+- Added synthetic LIS, EMR and gateway scenarios. Review approved service labels and metadata before sharing reports.
 - Added default message redaction and service aliases.
 - Added protected report creation, parsing statistics and explicit exit codes.
 - Added chronological anomaly summaries and bounded timeline details.

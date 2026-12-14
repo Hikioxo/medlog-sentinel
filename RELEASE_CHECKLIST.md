@@ -1,6 +1,6 @@
 # OSS release readiness
 
-**Unreleased.** Keep the following items open until evidence is recorded for the release candidate.
+**0.1.0** — The final commit must pass all eight CI jobs before tagging. The release assets include the distribution checksums.
 
 ## Security and privacy
 
@@ -14,16 +14,16 @@
 ### Release controls
 
 - [x] Reviewed tracked content, reachable history and development archives. Maintainer confirmed synthetic provenance and publication permissions.
-- [ ] Confirm the expanded service allowlist, residual metadata, trusted output directory assumptions and temporary file cleanup risks are acceptable.
+- [x] Maintainer accepted the service allowlist, residual metadata, trusted output directory assumptions and temporary file cleanup risks for 0.1.0.
 
 ## Validation and distribution
 
 - [x] Local Windows Python 3.11.9 regression run at P8. 25 passed, two POSIX/Linux tests skipped. The three synthetic scenarios matched the README in Markdown and JSON.
-- [ ] Verify action pins and record the candidate commit and successful GitHub Actions run links for all eight Windows and Ubuntu jobs, Python 3.11 through 3.14. Remote results are pending. Confirm Linux no-replace, fallback and symlink race checks actually ran.
-- [ ] Verify supported filesystems and interpreters. Document unsupported combinations. No evidence yet for other platforms.
-- [ ] Select a release version, update the unreleased changelog and rebuild sdist and wheel from the approved clean tree. Check license, metadata and contents against an allowlist. Exclude logs, reports, credentials, tests, examples and internal checkpoints. Record hashes.
-- [ ] Install the candidate wheel offline in fresh environments outside the checkout. Check help, both report formats, thresholds, privacy and overwrite refusal. P7 tested a development build before P8.
-- [ ] Obtain explicit release approval before tagging or publishing.
+- [x] Verified action pins. [Baseline 29652f5](https://github.com/Hikioxo/medlog-sentinel/actions/runs/49185657829) passed all eight jobs. The maintainer confirmed publication races, Linux fallback and symlink tests passed without skips on all four Ubuntu jobs.
+- [x] Validation covers Windows and Ubuntu runner filesystems with Python 3.11–3.14. Other filesystems and interpreters remain unverified. File output requires no-replace rename or safe hard links.
+- [x] Built the 0.1.0 sdist and wheel from allowlisted inputs. Verified archive contents, license and metadata. Recorded both SHA-256 hashes in `SHA256SUMS.txt`.
+- [x] Installed the wheel offline outside the checkout in a clean Windows Python 3.11.9 environment. Help, Markdown, JSON, threshold overrides, redaction and overwrite refusal passed.
+- [x] Maintainer approved tagging and publishing conditional on all eight final CI jobs passing. Check [workflow runs](https://github.com/Hikioxo/medlog-sentinel/actions/workflows/tests.yml) for the exact release commit before tagging.
 
 ## Reproducing the earlier memory measurement
 
