@@ -1,3 +1,10 @@
+<img src="assets/banner.png" width="100%" alt="MedLog-Sentinel — Local log analysis and incident triage for healthcare systems">
+
+[![CI on main](https://github.com/Hikioxo/medlog-sentinel/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Hikioxo/medlog-sentinel/actions/workflows/tests.yml)
+[![Python 3.11–3.14](https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB)](.github/workflows/tests.yml)
+[![MIT license](https://img.shields.io/badge/license-MIT-16825D)](LICENSE)
+[![v0.1.0 pre-release](https://img.shields.io/badge/v0.1.0-pre--release-D97706)](https://github.com/Hikioxo/medlog-sentinel/releases/tag/v0.1.0)
+
 # MedLog-Sentinel
 
 **MedLog-Sentinel** is a lightweight command-line diagnostic utility designed for Application Support Engineers and Site Reliability teams managing Hospital Information Management Systems (HIMS) and Laboratory Information Systems (LIS).
